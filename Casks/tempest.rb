@@ -1,6 +1,6 @@
 cask "tempest" do
-  version "0.24.0"
-  sha256 "a36d8e0e2a623b58146d6f55f8aef42fc5b3a03bb0552eef39e78ae9347f9d92"
+  version "0.25.0"
+  sha256 "8634413ded5314542940a44db4395ee60f89cb04d6e540c01c30f3ff046c9c1c"
 
   url "https://github.com/MattFlower/tempest/releases/download/v#{version}/Tempest.dmg"
   name "Tempest"
@@ -10,6 +10,7 @@ cask "tempest" do
   depends_on macos: ">= :ventura"
 
   app "Tempest.app"
+  binary "#{appdir}/Tempest.app/Contents/Resources/app/bun/tempest"
 
   zap trash: [
     "~/Library/Application Support/com.tempest.app",
