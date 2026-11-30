@@ -1,6 +1,6 @@
 cask "tempest" do
-  version "0.25.0"
-  sha256 "8634413ded5314542940a44db4395ee60f89cb04d6e540c01c30f3ff046c9c1c"
+  version "0.26.0"
+  sha256 "4206ba45689bcff99c6420c5a36f86e684569418f1a0afca2c84c59f57f86aac"
 
   url "https://github.com/MattFlower/tempest/releases/download/v#{version}/Tempest.dmg"
   name "Tempest"
