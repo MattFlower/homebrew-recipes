@@ -1,7 +1,6 @@
 # The Homebrew cask for Tempest, written to the tap as Casks/tempest.rb by
-# the release workflow, which fills in 0.27.0, e77e0045337b10b7fbe6f6f1d2bb4ff113c8b056a259ccff5ba0fad2f1cbf632 (of Tempest.dmg)
-# and MattFlower/tempest-rs (owner/name of the repository whose releases hold the
-# disk image).
+# the release workflow, which fills in the version, the SHA-256 of
+# Tempest.dmg and the repository whose releases hold the disk image.
 #
 # Earlier versions (the Electrobun app) put a shim at bin/tempest from a
 # postflight block, because that bundle unpacked itself on first launch.
@@ -9,8 +8,8 @@
 # a `binary` stanza is enough; the preflight removes the old shim, which
 # Homebrew would otherwise refuse to link over.
 cask "tempest" do
-  version "0.27.0"
-  sha256 "e77e0045337b10b7fbe6f6f1d2bb4ff113c8b056a259ccff5ba0fad2f1cbf632"
+  version "0.27.1"
+  sha256 "576067f38f9ca857771d9636ada4fc804958ca2413d1bb67e4cd5eef3776a8cc"
 
   url "https://github.com/MattFlower/tempest-rs/releases/download/v#{version}/Tempest.dmg"
   name "Tempest"
