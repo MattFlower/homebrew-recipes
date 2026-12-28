@@ -8,8 +8,8 @@
 # a `binary` stanza is enough; the preflight removes the old shim, which
 # Homebrew would otherwise refuse to link over.
 cask "tempest" do
-  version "0.57.0"
-  sha256 "35a3adc5d7cb866f272d0259103057a571eb83a4662b6d7aa8a09729d2904e6e"
+  version "0.58.0"
+  sha256 "2e010595543e9fa3240fd39d3ffeb92d975cec59ef781dcc96aa40f1e801f587"
 
   url "https://github.com/MattFlower/tempest-rs/releases/download/v#{version}/Tempest.dmg"
   name "Tempest"
